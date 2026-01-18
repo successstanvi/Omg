@@ -1,4 +1,5 @@
-from moviepy.editor import ImageSequenceClip
+from moviepy.video.io.ImageSequenceClip import ImageSequenceClip
+
 from PIL import Image, ImageDraw, ImageFont
 import numpy as np, uuid
 from config import WIDTH, HEIGHT, FPS, FONT_PATH
